@@ -1,12 +1,10 @@
-[![Download the latest release](docs/img/download-button.png)](https://github.com/peter88213/nv_tlview/raw/main/dist/nv_tlview_v$Version.pyz)
-[![Changelog](docs/img/changelog-button.png)](docs/changelog.md)
-[![News/Feedback](docs/img/news-button.png)](https://github.com/peter88213/novelibre/discussions)
-[![Online help](docs/img/help-button.png)](https://peter88213.github.io/nvhelp-en/nv_tlview/)
+[Home](https://peter88213.github.io/novelibre-en/) > nv_tlview plugin
+
+---
 
 
-# ![T](icons/tlview.png) nv_tlview
 
-The [novelibre](https://github.com/peter88213/novelibre/) Python program helps authors organize novels.  
+The [novelibre](https://peter88213.github.io/novelibre-en/) Python program helps authors organize novels.  
 
 *nv_tlview* is a plugin providing a timeline view with sections 
 that are given a narrative date/day and time. 
@@ -17,7 +15,7 @@ that are given a narrative date/day and time.
 
 ## Requirements
 
-- [novelibre](https://github.com/peter88213/novelibre/) version $ApiVersion+
+- [novelibre](https://peter88213.github.io/novelibre-en/) version $ApiVersion+
 
 ## Download and install
 
@@ -28,7 +26,8 @@ Download the latest release [nv_tlview_v$Version.pyz](https://github.com/peter88
 - Launch *nv_tlview_v$Version.pyz* by double-clicking (Windows desktop),
 - or execute `python nv_tlview_v$Version.pyz` (Windows), resp. `python3 nv_tlview_v$Version.pyz` (Linux) on the command line.
 
-> [!IMPORTANT]
+> **Important**
+>
 > Many web browsers recognize the download as an executable file and offer to open it immediately. 
 > This starts the installation under Windows.
 > 
