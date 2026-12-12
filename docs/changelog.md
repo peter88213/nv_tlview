@@ -10,6 +10,7 @@
 - Handling a TclError that might occur due to ESC button binding.
 
 API: 5.63
+
 Based on novelibre 5.68.1
 
 
@@ -20,6 +21,7 @@ Based on novelibre 5.68.1
     - Made the button icons' background white instead of transparent.
 
 API: 5.63
+
 Based on novelibre 5.67.4
 
 
@@ -29,6 +31,7 @@ Based on novelibre 5.67.4
 - Refactored the code
 
 API: 5.63
+
 Based on novelibre 5.63.2
 
 
@@ -37,6 +40,7 @@ Based on novelibre 5.63.2
 - Adapting the selection indicator to the color mode.
 
 API: 5.55
+
 Based on novelibre 5.57.0
 
 
@@ -46,6 +50,7 @@ Based on novelibre 5.57.0
 - Offering dark mode/bright mode.
 
 API: 5.55
+
 Based on novelibre 5.55.10
 
 
@@ -54,6 +59,7 @@ Based on novelibre 5.55.10
 - Refactored the code for better maintainability.
 
 API: 5.50
+
 Based on novelibre 5.50.0
 
 
@@ -62,6 +68,7 @@ Based on novelibre 5.50.0
 - Using the toolbar and menu methods provided with novelibre 5.44.
 
 API: 5.44
+
 Based on novelibre 5.44.3
 
 
@@ -70,6 +77,7 @@ Based on novelibre 5.44.3
 - Under Linux, the *idle3* package is no longer needed for displaying tooltips.
 
 API: 5.35
+
 Based on novelibre 5.35.1
 
 
@@ -80,6 +88,7 @@ Based on novelibre 5.35.1
 - Reformatted the code according to PEP-8.
 
 API: 5.0
+
 Based on novelibre 5.29.1 (5.30.0)
 
 
@@ -89,6 +98,7 @@ Based on novelibre 5.29.1 (5.30.0)
 - Reformatted parts of the code according to PEP-8.
 
 API: 5.0
+
 Based on novelibre 5.26.4
 
 
@@ -97,6 +107,7 @@ Based on novelibre 5.26.4
 - Prevent flickering when opening the window.
 
 API: 5.0
+
 Based on novelibre 5.24.3
 
 
@@ -105,6 +116,7 @@ Based on novelibre 5.24.3
 - Making sure the window reopens at the last size.
 
 API: 5.0
+
 Based on novelibre 5.24.3
 
 
@@ -113,6 +125,7 @@ Based on novelibre 5.24.3
 - Fixed a bug where the scale is not adjusted when maximizing the window.
 
 API: 5.0
+
 Based on novelibre 5.23.5
 
 
@@ -123,6 +136,7 @@ Based on novelibre 5.23.5
 - Refactored the code, making the colors configurable.
 
 API: 5.0
+
 Based on novelibre 5.23.5
 
 
@@ -131,6 +145,7 @@ Based on novelibre 5.23.5
 - Preventing the small-size overview from shrinking. 
 
 API: 5.0
+
 Based on novelibre 5.23.5
 
 
@@ -139,6 +154,7 @@ Based on novelibre 5.23.5
 - Providing a small-scale overview at the bottom.
 
 API: 5.0
+
 Based on novelibre 5.23.5
 
 
@@ -148,6 +164,7 @@ Based on novelibre 5.23.5
   the mouse button without having changed the position or duration.
 
 API: 5.0
+
 Based on novelibre 5.23.2
 
 
@@ -156,6 +173,7 @@ Based on novelibre 5.23.2
 - Refactored the code for better performance.
 
 API: 5.0
+
 Based on novelibre 5.19.1
 
 
@@ -164,6 +182,7 @@ Based on novelibre 5.19.1
 - Menu rewording.
 
 API: 5.0
+
 Based on novelibre 5.18.0
 
 
@@ -176,6 +195,7 @@ Refactored for better maintainability
 - Removed unused key definitions from the platform module.
 
 API: 5.0
+
 Based on novelibre 5.18.0
 
 
@@ -185,6 +205,7 @@ Based on novelibre 5.18.0
 - Refactored the settings.
 
 API: 5.0
+
 Based on novelibre 5.18.0
 
 
@@ -193,6 +214,7 @@ Based on novelibre 5.18.0
 - Fixed a regression from version 5.2.0 where going to a section without a time is not possible.
 
 API: 5.0
+
 Based on novelibre 5.18.0
 
 
@@ -203,6 +225,7 @@ Refactored the code for better maintainability:
 - TlvController: Made onDoubleClick an optional argument.
 
 API: 5.0
+
 Based on novelibre 5.17.6
 
 
@@ -211,6 +234,7 @@ Based on novelibre 5.17.6
 - Refactored: TlvController providing a hook for the double-clicking event.
 
 API: 5.0
+
 Based on novelibre 5.17.6
 
 
@@ -219,6 +243,7 @@ Based on novelibre 5.17.6
 - Fixed a bug where exception may occur because the observer is not properly deleted when closing the window. 
 
 API: 5.0
+
 Based on novelibre 5.17.4
 
 
@@ -231,6 +256,7 @@ Refactored the code for better maintainability:
 - Moved the standalone viewer to its own project "timeline-viewer-tk".
 
 API: 5.0
+
 Based on novelibre 5.17.4
 
 
@@ -246,6 +272,7 @@ Refactored the code for better maintainability:
   to model.novel.
 
 API: 5.0
+
 Based on novelibre 5.17.4
 
 
@@ -255,6 +282,7 @@ Based on novelibre 5.17.4
 - Refactored the code, decoupling the timeline view from the novel tree view. 
 
 API: 5.0
+
 Based on novelibre 5.17.3
 
 
@@ -263,6 +291,7 @@ Based on novelibre 5.17.3
 - Set the minimum window size to 400x200. 
 
 API: 5.0
+
 Based on novelibre 5.11.0
 
 
@@ -271,6 +300,7 @@ Based on novelibre 5.11.0
 - Secured the calculation against overflow. 
 
 API: 5.0
+
 Based on novelibre 5.6.0
 
 
@@ -284,6 +314,7 @@ Library update:
 - Refactor the code for better maintainability.
 
 API: 5.0
+
 Based on novelibre 5.0.27
 
 ### Version 1.9.1
@@ -297,8 +328,9 @@ Refactor the code for better maintainability:
 - Replace global constants with class constants.
 - Move platform-specific modules to their own package.
 
-Compatible with novelibre 4.11
 Based on apptk 2.2.0
+
+Compatible with novelibre 4.11
 
 ### Version 1.9.0
 
